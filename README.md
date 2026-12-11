@@ -20,7 +20,6 @@ This project provides an easy way to keep track of tasks through a clean and int
 6. Shadcn/ui component library
 7. JavaScript Programming language
 
-
 📂 Project Structure
 ```
 todoapp/
@@ -54,14 +53,25 @@ cd todoapp
 ```
 npm install
 ```
-4. Run the Development Server
+4. Configure Environment Variables
+
+create a .env local file inside the noteapp directory.
+
+env
+```
+MONGODB_URI=your_mongodb_connection_string
+```
+
+Replace the placeholder with your actual MongoDB connection string.
+
+5. Start the Development Server
 ```
 npm run dev
 ```
-5. Open in Browser
 
-Visit:
+6. Open in Browser
 
+Visit the following URL:
 ```
 http://localhost:3000
 ```
