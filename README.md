@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+📝 TodoApp – Task Management Application
+-
+A simple and user-friendly Todo Application designed to help users organize their daily tasks, manage activities, and improve productivity.
+This project provides an easy way to keep track of tasks through a clean and intuitive interface.
 
-## Getting Started
+✨ Features
+1. ➕ Add Tasks: Create new tasks easily.
+2. 📋 View Tasks: Display your task list in an organized way.
+3. ✅ Complete Tasks: Mark tasks as completed.
+4. 🗑️ Delete Tasks: Remove tasks that are no longer needed.
+5. 📱 Responsive Design: Accessible across different screen sizes.
+6. 🎨 User-Friendly Interface: Simple and clean design.
 
-First, run the development server:
+🛠️ Tech Stack
+1. Next.js React framework
+2. React Frontend library
+3. MongoDB Database
+4. Mongoose Database modeling
+5. TailwindCSS Styling
+6. JavaScript Programming language
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+📂 Project Structure
 ```
+todoapp/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── styles/
+│   └── ...
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
+Note: The folder structure above is illustrative. Adjust it to match your actual project.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+⚙️ Installation & Setup
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Follow these steps to run the project locally.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Clone the Repository
+```
+git clone https://github.com/Tapanpatel31/todoapp.git
+```
+2. Navigate to the Project Directory
+```
+cd todoapp
+```
+3. Install Dependencies
+```
+npm install
+```
+4. Run the Development Server
+```
+npm run dev
+```
+5. Open in Browser
 
-## Learn More
+Visit:
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+http://localhost:3000
+```
