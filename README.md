@@ -17,7 +17,8 @@ This project provides an easy way to keep track of tasks through a clean and int
 3. MongoDB Database
 4. Mongoose Database modeling
 5. TailwindCSS Styling
-6. JavaScript Programming language
+6. Shadcn/ui component library
+7. JavaScript Programming language
 
 
 📂 Project Structure
